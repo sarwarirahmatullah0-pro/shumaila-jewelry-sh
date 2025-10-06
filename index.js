@@ -1,0 +1,1 @@
+const express=require('express');const app=express();app.use(express.json());app.get('/api/health',(req,res)=>res.json({ok:true}));app.post('/api/orders',(req,res)=>{console.log('ORDER',req.body);res.json({ok:true,id:'ORD'+Date.now()});});app.listen(4000,()=>console.log('Listening'));
